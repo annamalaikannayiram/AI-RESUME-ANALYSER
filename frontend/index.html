@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Quest AI Engine</title>
+    <!-- Modern Font: Outfit -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <!-- HEADER -->
+        <header class="glass-header">
+            <h1>🎮 Career Quest <span class="accent">AI Engine</span></h1>
+            <p>Generate your ultimate gamified learning journey.</p>
+        </header>
+
+        <!-- CHARACTER BUILDER (Input Form) -->
+        <main id="character-builder-view" class="container">
+            <div class="card glass-panel">
+                <h2>Configure Your Character</h2>
+                <form id="stats-form">
+                    <div class="form-group">
+                        <label for="skills">Current Skills (e.g. Python, SQL)</label>
+                        <input type="text" id="skills" required placeholder="Enter your skills...">
+                    </div>
+                    <div class="form-group">
+                        <label for="levels">Skill Levels (e.g. Beginner)</label>
+                        <input type="text" id="levels" required placeholder="Enter your level...">
+                    </div>
+                    <div class="form-group">
+                        <label for="goal">Career Goal (e.g. Data Scientist)</label>
+                        <input type="text" id="goal" required placeholder="What is your destiny?">
+                    </div>
+                    <div class="form-group">
+                        <label for="time">Time Availability (e.g. 10 hrs/week)</label>
+                        <input type="text" id="time" required placeholder="How much time can you grind?">
+                    </div>
+                    <button type="submit" class="btn-primary">Generate Quest 🚀</button>
+                </form>
+            </div>
+        </main>
+
+        <!-- LOADING STATE -->
+        <div id="loading-view" class="container hidden">
+            <div class="loader"></div>
+            <h2 class="pulse-text">The AI Game Master is forging your path...</h2>
+        </div>
+
+        <!-- GAME WORLD (Output Dashboard) -->
+        <main id="game-world-view" class="container hidden">
+            <div class="quest-header card glass-panel">
+                <h2 id="quest-title">Quest Title</h2>
+                <p id="quest-overview">Overview loading...</p>
+                <button id="btn-restart" class="btn-secondary mt-1">Start New Character</button>
+            </div>
+
+            <div id="levels-container" class="levels-grid mt-2">
+                <!-- Levels will be injected here via JS -->
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
